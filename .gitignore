@@ -1,0 +1,13 @@
+# Obsidian workspace settings
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian trash
+.trash/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Git plugin settings
+.obsidian/plugins/obsidian-git/data.json
