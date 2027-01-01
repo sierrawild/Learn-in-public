@@ -26,4 +26,4 @@ Alternatively you can use **`if`** statement.
 if index > len(items):
 	index = 0
 ```
-This might be better if you want to know when the list have finished. For example if you cycled through inventory and want to identyfy it
+This might be better if you want to know when the list have finished. For example if you cycled through inventory and want to identify it by playing a sound
